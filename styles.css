@@ -1,0 +1,31 @@
+body{
+  font-family: Calibri, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #CAF4f4;
+}
+.timer-container{
+  text-align: center;
+  background: #fff2cc;
+  padding: 40px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#timer-display{
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+button{
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 5px;
+  cursor: pointer;
+  background-color: #fde09d;
+  color: black;
+  border-radius: 10px;
+  border: none;
+}
+button:hover{
+  background-color: #fcb103;
+}
